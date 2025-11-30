@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #847cef;
+    color: #8d0ff5;
+    line-height: 1.6;
+}
+
+a {
+    color: #007bff; /* Couleur des liens par défaut */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/*Style de la barre de navigation (topbar)*/
+.topbar {
+    background-color: #5b0ce3; /* Un fond bleu/gris foncé */
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between; /* Pour séparer le logo et les liens */
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    color: rgb(247, 0, 185);
+    margin-left: 20px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #021ffc; /* Changement de couleur au survol */
+    text-decoration: none;
+}
+
+/*Mise en page principale (main.page et grid-two) */
+.page {
+    padding: 40px 5%;
+}
+
+/*Style des cartes*/
+.card, .hero {
+    background-color: rgb(251, 163, 2);
+    padding: 30px;
+    border: 1px solid #514f4f;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h3, .hero h2 {
+    color: #7304fa; /* couleur titre "accéder à ton compte" */
+    border-bottom: 2px solid #fb0404; /*couleur trait*/
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/*Style des formulaires et champs*/
+.field {
+    margin-bottom: 15px;
+}
+
+.field label {
+    display: block; /* La légende prend toute la largeur */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #f403c8; /*bordure des champs à remplir*/
+    border-radius: 4px;
+    box-sizing: border-box; /* Pour que le padding ne dépasse pas la largeur */
+}
+
+.actions {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/*Style des boutons*/
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #013c01; /* Vert pour le bouton principal */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #4cae4c;
+    text-decoration: none;
+}
+
+.btn.secondary {
+    background-color: #f0ad4e; /* Orange pour le bouton secondaire */
+}
+
+/*Styles spécifiques au Tableau de bord*/
+.hero .eyebrow {
+    color: #6410f4;
+    font-size: 0.9em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.table {
+    padding: 15px 0;
+}
+
+.badge {
+    background-color: #d2e909;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+}
